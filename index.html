@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MECHA STORE | Electrónica y Robótica</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>MECHA<span>STORE</span></span>
+    </div>
+
+    <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#nosotros">Nosotros</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <button class="icon-button" id="favoriteBtn">
+            ♡
+        </button>
+
+        <button class="cart-button" id="openCart">
+            🛒
+            <span>Carrito</span>
+            <b id="cartCount">0</b>
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            ⚡ ELECTRÓNICA • ROBÓTICA • INNOVACIÓN
+        </div>
+
+        <h1>
+            Construye.<br>
+            <span>Programa.</span><br>
+            Innova.
+        </h1>
+
+        <p>
+            Todo lo que necesitas para crear tus próximos
+            proyectos de electrónica, Arduino y robótica.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#productos" class="primary-button">
+                Explorar productos →
+            </a>
+
+            <a href="#categorias" class="secondary-button">
+                Ver categorías
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="circuit-circle">
+            <div class="robot">🤖</div>
+        </div>
+
+        <div class="floating-card card-one">
+            ⚙️ Motores
+        </div>
+
+        <div class="floating-card card-two">
+            🔌 Arduino
+        </div>
+
+        <div class="floating-card card-three">
+            📡 Sensores
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="categories" id="categorias">
+
+    <div class="section-title">
+        <span>CATEGORÍAS</span>
+        <h2>Encuentra lo que necesitas</h2>
+    </div>
+
+    <div class="category-grid">
+
+        <button class="category-card" data-category="Arduino">
+            <div>🔵</div>
+            <h3>Arduino</h3>
+            <p>Placas y accesorios</p>
+        </button>
+
+        <button class="category-card" data-category="Sensores">
+            <div>📡</div>
+            <h3>Sensores</h3>
+            <p>Detecta y mide</p>
+        </button>
+
+        <button class="category-card" data-category="Motores">
+            <div>⚙️</div>
+            <h3>Motores</h3>
+            <p>Movimiento y potencia</p>
+        </button>
+
+        <button class="category-card" data-category="Robótica">
+            <div>🤖</div>
+            <h3>Robótica</h3>
+            <p>Kits y módulos</p>
+        </button>
+
+        <button class="category-card" data-category="Componentes">
+            <div>🔌</div>
+            <h3>Componentes</h3>
+            <p>Todo para tu circuito</p>
+        </button>
+
+    </div>
+
+</section>
+
+
+<section class="products-section" id="productos">
+
+    <div class="products-header">
+
+        <div class="section-title">
+            <span>TIENDA</span>
+            <h2>Productos destacados</h2>
+        </div>
+
+        <div class="search-box">
+            🔎
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Buscar productos..."
+            >
+        </div>
+
+    </div>
+
+
+    <div class="filter-buttons">
+
+        <button class="filter active" data-filter="Todos">
+            Todos
+        </button>
+
+        <button class="filter" data-filter="Arduino">
+            Arduino
+        </button>
+
+        <button class="filter" data-filter="Sensores">
+            Sensores
+        </button>
+
+        <button class="filter" data-filter="Motores">
+            Motores
+        </button>
+
+        <button class="filter" data-filter="Robótica">
+            Robótica
+        </button>
+
+        <button class="filter" data-filter="Componentes">
+            Componentes
+        </button>
+
+    </div>
+
+
+    <div class="products-grid" id="productsGrid"></div>
+
+</section>
+
+
+<section class="promo">
+
+    <div>
+        <span>PARA LOS QUE CONSTRUYEN</span>
+
+        <h2>
+            Lleva tu próximo proyecto
+            al siguiente nivel.
+        </h2>
+
+        <p>
+            Componentes seleccionados para estudiantes,
+            makers, ingenieros y apasionados por la tecnología.
+        </p>
+
+        <a href="#productos" class="primary-button">
+            Comprar ahora →
+        </a>
+    </div>
+
+    <div class="promo-icon">
+        ⚙️
+    </div>
+
+</section>
+
+
+<section class="about" id="nosotros">
+
+    <div class="section-title">
+        <span>MECHA STORE</span>
+        <h2>¿Por qué nosotros?</h2>
+    </div>
+
+    <div class="benefits">
+
+        <div class="benefit">
+            <div>🚚</div>
+            <h3>Envíos rápidos</h3>
+            <p>Recibe tus componentes donde los necesites.</p>
+        </div>
+
+        <div class="benefit">
+            <div>🛡️</div>
+            <h3>Compra segura</h3>
+            <p>Proceso de compra sencillo y confiable.</p>
+        </div>
+
+        <div class="benefit">
+            <div>🔧</div>
+            <h3>Productos para makers</h3>
+            <p>Componentes pensados para tus proyectos.</p>
+        </div>
+
+        <div class="benefit">
+            <div>💬</div>
+            <h3>Soporte</h3>
+            <p>Te ayudamos a elegir los componentes adecuados.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-logo">
+        ⚡ MECHA STORE
+    </div>
+
+    <p>
+        Electrónica, robótica e innovación.
+    </p>
+
+    <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+    </div>
+
+    <small>
+        © 2026 MECHA STORE. Todos los derechos reservados.
+    </small>
+
+</footer>
+
+
+<!-- CARRITO -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart" id="cart">
+
+    <div class="cart-header">
+
+        <h2>Tu carrito</h2>
+
+        <button id="closeCart">
+            ×
+        </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+
+        <div class="subtotal">
+            <span>Subtotal</span>
+            <strong id="cartTotal">$0.00 MXN</strong>
+        </div>
+
+        <button class="checkout-button" id="checkout">
+            Proceder al pago →
+        </button>
+
+        <button class="continue-button" id="closeCart2">
+            Seguir comprando
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- MODAL CHECKOUT -->
+
+<div class="modal-overlay" id="modalOverlay">
+
+    <div class="checkout-modal">
+
+        <button class="modal-close" id="closeModal">
+            ×
+        </button>
+
+        <h2>Finalizar compra</h2>
+
+        <p class="modal-description">
+            Esta es una demostración de checkout.
+        </p>
+
+        <form id="checkoutForm">
+
+            <label>
+                Nombre completo
+                <input type="text" required placeholder="Tu nombre">
+            </label>
+
+            <label>
+                Correo electrónico
+                <input type="email" required placeholder="correo@email.com">
+            </label>
+
+            <label>
+                Dirección
+                <input type="text" required placeholder="Dirección de envío">
+            </label>
+
+            <label>
+                Método de pago
+                <select required>
+                    <option value="">Seleccionar</option>
+                    <option>Tarjeta</option>
+                    <option>Transferencia</option>
+                    <option>Pago contra entrega</option>
+                </select>
+            </label>
+
+            <button type="submit" class="primary-button">
+                Confirmar pedido
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<div class="notification" id="notification">
+    Producto agregado al carrito ✓
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
